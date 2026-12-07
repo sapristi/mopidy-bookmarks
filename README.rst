@@ -153,6 +153,8 @@ Install by running::
 
     python3 -m pip install Mopidy-Bookmarks
 
+This extension works with both Mopidy 4 and Mopidy 3 (from version 0.2.0 on).
+
 Note that this extension is a dependency of ``mopidy-mowecl``, so it will already be installed if you are using this client.
 
 
